@@ -1,0 +1,25 @@
+{
+  "name": "speech-to-text-ia",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start",
+  "export": "next export"
+},
+  "dependencies": {
+    "bootstrap-icons": "^1.13.1",
+    "next": "15.5.3",
+    "react": "19.1.0",
+    "react-bootstrap-icons": "^1.11.6",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.3",
+    "tailwindcss": "^4"
+  }
+}
